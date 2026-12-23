@@ -3,7 +3,7 @@
   "kind": "program",
   "title": "Governance programs",
   "use": "A vote cast through one of these counts as a DAO vote in the Builder branch.",
-  "version": 1,
+  "version": 2,
   "titleCode": "recognized.governance-programs.title",
   "useCode": "recognized.governance-programs.use",
   "entries": [

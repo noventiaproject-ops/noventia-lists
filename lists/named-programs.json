@@ -3,7 +3,7 @@
   "kind": "program",
   "title": "Programs named in reports",
   "use": "A distribution report names these programs when tokens move to them. A program with no entry is shown by its address.",
-  "version": 1,
+  "version": 2,
   "titleCode": "recognized.named-programs.title",
   "useCode": "recognized.named-programs.use",
   "entries": [

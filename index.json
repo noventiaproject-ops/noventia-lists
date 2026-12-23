@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-16",
+  "asOf": "2026-12-23",
   "infrastructureVersion": "ex3-lp2-br1",
   "lists": [
     {
@@ -41,16 +41,16 @@
     {
       "id": "pool-programs",
       "kind": "program",
-      "version": 1,
-      "entries": 24,
-      "copied": 24,
+      "version": 2,
+      "entries": 26,
+      "copied": 26,
       "linked": 0,
       "file": "lists/pool-programs.json"
     },
     {
       "id": "governance-programs",
       "kind": "program",
-      "version": 1,
+      "version": 2,
       "entries": 2,
       "copied": 2,
       "linked": 0,
@@ -59,7 +59,7 @@
     {
       "id": "named-programs",
       "kind": "program",
-      "version": 1,
+      "version": 2,
       "entries": 11,
       "copied": 11,
       "linked": 0,
